@@ -1,33 +1,40 @@
 ====================================================================
-PDF PRO POKJAWAS CILEGON — PAKET DEPLOY ONLINE + INSTALL PWA (v2.3.2)
-Instansi: Pokjawas Madrasah
+PDF PRO POKJAWAS CILEGON — PAKET DEPLOY ONLINE + INSTALL PWA (v2.4.0)
+Instansi: Pokjawas Madrasah Kota Cilegon
 ====================================================================
 
-PERBAIKAN LOGO PWA (LAPTOP & HP):
-- Semua ikon PNG telah diratakan ke format RGB solid (tanpa tepi semi-transparan).
-- Ditambahkan ikon lengkap langsung di folder root: favicon.ico (16/32/48),
-  icon-48.png, apple-touch-icon.png (180x180), icon-192.png, icon-512.png,
-  icon-192-maskable.png, dan icon-512-maskable.png (salinan folder icons/ tetap ada).
-- Tag <link> di index.html diperbarui menunjuk langsung ke file ikon PNG/ICO
-  (menggantikan favicon base64 berukuran besar) tanpa mengubah hash CSP SHA-256.
-- Service Worker diperbarui ke v2.3.2 dengan validasi Content-Type agar halaman HTML
-  tidak pernah tersimpan ke cache sebagai ikon.
-- Path relatif (./) dipertahankan agar kompatibel di Cloudflare Pages (root domain)
-  maupun GitHub Pages (subfolder).
+PEMBARUAN LOGO & PERFORMA (v2.4.0):
+- Seluruh ikon aplikasi terinstal (PWA), favicon, dan Apple Touch Icon dibuat
+  ulang dari logo Pokjawas Nasional resolusi tinggi (1024x971) yang dipusatkan
+  secara presisi di atas latar putih bersih (#FFFFFF) agar tampil tajam dan
+  kontras di layar utama HP Android, iPhone, maupun Laptop.
+- Ikon maskable (icon-192-maskable.png & icon-512-maskable.png) diberi ruang
+  aman (safe zone 72%) sehingga bingkai hijau logo tidak terpotong oleh bentuk
+  ikon bulat/kotak di HP Android.
+- Seluruh 13 logo Pokjawas di dalam halaman web (beranda, 12 alat PDF, dan
+  bilah navigasi atas) diganti menggunakan file ./logo-pokjawas.png terbaru
+  sehingga lebih tajam dan menghemat ukuran index.html sekitar 1,78 MB.
+- Seluruh 7 hash keamanan CSP SHA-256 tetap utuh tanpa perubahan pada skrip.
+- Service Worker diperbarui ke pdf-pro-pokjawas-v2.4.0 dengan penanda
+  versi ?v=240 dan aturan Cache-Control baru di _headers agar pembaruan
+  di Cloudflare Pages langsung aktif tanpa tertahan cache lama.
 
-CARA DEPLOY ULANG KE GITHUB + CLOUDFLARE PAGES:
-1. Ekstrak seluruh isi file ZIP ini.
-2. Unggah SEMUA file dan folder (index.html, manifest.webmanifest, sw.js, _headers,
-   favicon.ico, *.png, dan folder icons/) ke root branch main repositori GitHub.
-3. Tunggu proses deploy Cloudflare Pages / GitHub Pages selesai.
+CARA DEPLOY KE GITHUB + CLOUDFLARE PAGES:
+1. Ekstrak seluruh isi file ZIP ini ke satu folder.
+2. Unggah SEMUA file dan folder hasil ekstrak (index.html, manifest.webmanifest,
+   sw.js, _headers, logo-pokjawas.png, favicon.ico, semua *.png, dan folder
+   icons/) langsung ke halaman depan (root) branch main repositori GitHub.
+   (Jangan membungkusnya di dalam subfolder baru.)
+3. Pastikan proyek Cloudflare Pages terhubung ke GitHub dan deploy terbaru
+   berstatus Success. Jika proyek Cloudflare dibuat dengan Direct Upload,
+   unggah langsung seluruh folder hasil ekstrak ke Cloudflare Pages.
 
-LANGKAH PENTING SEBELUM INSTALL ULANG (AGAR CACHE LAMA HILANG):
-1. Uninstall aplikasi PDF Pro Pokjawas versi lama dari Laptop dan HP terlebih dahulu.
-2. Buka alamat website di browser, lalu muat ulang paksa (Ctrl+Shift+R di laptop,
-   atau bersihkan data situs untuk domain tersebut di pengaturan browser HP).
-3. Verifikasi ikon aktif dengan membuka https://<domain-anda>/icon-192.png di browser
-   (harus tampil logo, bukan halaman aplikasi / 404).
-4. Pasang ulang aplikasi melalui tombol "Install App" atau menu browser:
-   - Laptop (Chrome/Edge) : Klik "Install App" atau ikon Install di bilah alamat.
-   - Android (Chrome)     : Ketuk "Install App" atau menu (⋮) -> Install aplikasi.
-   - iPhone/iPad (Safari) : Ketuk Bagikan (Share) -> Tambahkan ke Layar Utama.
+VERIFIKASI & INSTALL ULANG DI HP ANDROID:
+1. Hapus aplikasi PDF Pokjawas versi lama lewat Pengaturan HP -> Aplikasi.
+2. Buka https://[alamat-web-anda]/sw.js?cek=240 di Chrome dan pastikan
+   baris kedua sudah tertulis: const CACHE_NAME = 'pdf-pro-pokjawas-v2.4.0';
+3. Buka alamat utama web di Google Chrome biasa (bukan mode Samaran dan bukan
+   browser bawaan WhatsApp).
+4. Ketuk ikon pengaturan/gembok di samping alamat web -> hapus Cookie dan data
+   situs -> tutup paksa Chrome -> buka ulang alamat web -> ketuk tombol
+   Install App atau menu titik tiga -> Tambahkan ke layar utama -> Instal.

@@ -1,9 +1,10 @@
 'use strict';
-const CACHE_NAME = 'pdf-pro-pokjawas-v2.3.2';
+const CACHE_NAME = 'pdf-pro-pokjawas-v2.4.0';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
+  './logo-pokjawas.png',
   './favicon.ico',
   './icon-48.png',
   './icon-192.png',
