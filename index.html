@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="id"><head><meta charset="utf-8"/><meta content="default-src 'none'; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data: blob:; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; media-src 'none'; frame-src 'none'; manifest-src 'self'; script-src 'sha256-LY6DaW8w9HcJ2Rhbg3csHL+yadkSel8vB53hF1VM1yw=' 'sha256-Fczlv/2MgOwtez2oDWQwGqqLwPgDRxIs+ZnvdDnavp4=' 'sha256-QPDEoNIcE6bwYX9zzu8TAwsxvuPiAgGnPvgkcSzhw20=' 'sha256-dzzODLJGzsUVUMwc0FrBl5hndXJ70fwYAoxd9xYhfcY=' 'sha256-Z8e5DZPzvI725NOb0YNAqc67ALGU94fO9Ps/D/2dU1E=' 'sha256-Yh4GhyheDSdzDHZUa9G9pGOO4ohjeqCMHd4rbAoWPm4=' 'sha256-onnjhIYYF5PPsaB++0iXu3xl3J/7iS+ML/wmjXpEluA='" http-equiv="Content-Security-Policy"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><meta content="no-referrer" name="referrer"/><title>PDF Pro Pokjawas Cilegon</title><meta content="#14664c" name="theme-color"/><meta content="yes" name="mobile-web-app-capable"/><meta content="yes" name="apple-mobile-web-app-capable"/><meta content="default" name="apple-mobile-web-app-status-bar-style"/><meta content="PDF Pokjawas" name="apple-mobile-web-app-title"/><link href="./manifest.webmanifest?v=240" rel="manifest"/><link href="./favicon.ico?v=240" rel="icon" sizes="any"/><link href="./icon-48.png?v=240" rel="icon" sizes="48x48" type="image/png"/><link href="./icon-192.png?v=240" rel="icon" sizes="192x192" type="image/png"/><link href="./icon-512.png?v=240" rel="icon" sizes="512x512" type="image/png"/><link href="./apple-touch-icon.png?v=240" rel="apple-touch-icon" sizes="180x180"/><style id="active-style">
+<html lang="id"><head><meta charset="utf-8"/><meta content="default-src 'none'; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data: blob:; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; media-src 'none'; frame-src 'none'; manifest-src 'self'; script-src 'sha256-LY6DaW8w9HcJ2Rhbg3csHL+yadkSel8vB53hF1VM1yw=' 'sha256-Fczlv/2MgOwtez2oDWQwGqqLwPgDRxIs+ZnvdDnavp4=' 'sha256-QPDEoNIcE6bwYX9zzu8TAwsxvuPiAgGnPvgkcSzhw20=' 'sha256-dzzODLJGzsUVUMwc0FrBl5hndXJ70fwYAoxd9xYhfcY=' 'sha256-Z8e5DZPzvI725NOb0YNAqc67ALGU94fO9Ps/D/2dU1E=' 'sha256-Yh4GhyheDSdzDHZUa9G9pGOO4ohjeqCMHd4rbAoWPm4=' 'sha256-1sdPdP5cWbpc8b1YqCFnW90QbTdHdKc4s77DkKLx+HM='" http-equiv="Content-Security-Policy"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><meta content="no-referrer" name="referrer"/><title>PDF Pro Pokjawas Cilegon</title><meta content="#14664c" name="theme-color"/><meta content="yes" name="mobile-web-app-capable"/><meta content="yes" name="apple-mobile-web-app-capable"/><meta content="default" name="apple-mobile-web-app-status-bar-style"/><meta content="PDF Pokjawas" name="apple-mobile-web-app-title"/><link href="./manifest.webmanifest?v=241" rel="manifest"/><link href="./favicon.ico?v=241" rel="icon" sizes="any"/><link href="./icon-48.png?v=241" rel="icon" sizes="48x48" type="image/png"/><link href="./icon-192.png?v=241" rel="icon" sizes="192x192" type="image/png"/><link href="./icon-512.png?v=241" rel="icon" sizes="512x512" type="image/png"/><link href="./apple-touch-icon.png?v=241" rel="apple-touch-icon" sizes="180x180"/><style id="active-style">
 /* Variabel Warna (Light Mode Default) */
 :root {
   --slate-50: #f8fafc; --slate-100: #f1f5f9; --slate-200: #e2e8f0; --slate-600: #475569; --slate-800: #1e293b; --slate-900: #0f172a;
@@ -310,6 +310,23 @@ button.btn-pilih:focus-visible, a:focus-visible { outline: 3px solid #b58b35; ou
 }
 @media(max-height:400px) { .pokjawas-nav-hint { display:none; } }
 .pokjawas-dock-home .pokjawas-brand { border-radius:11px; }
+.pokjawas-brand-actions { display:flex; flex:0 0 auto; align-items:center; gap:6px; margin-left:auto; }
+.pokjawas-brand .dock-help { white-space:nowrap; }
+.pokjawas-brand .dock-install { background:#d9b65c; color:#073b2c; border-color:#f6db94; font-weight:700; box-shadow:0 2px 6px #00000024; }
+.pokjawas-brand .dock-install:hover { background:#e7c878; }
+@media(max-width:520px) {
+ .pokjawas-brand { gap:6px; padding:6px 8px; }
+ .pokjawas-brand-logos { padding:2px 4px; gap:3px; }
+ .pokjawas-brand-logos img { width:22px; height:22px; }
+ .pokjawas-brand-text strong { font-size:.88rem; }
+ .pokjawas-brand-text span { font-size:.68rem; }
+ .pokjawas-brand-actions { gap:4px; }
+ .pokjawas-brand .dock-help { font-size:.74rem; padding:5px 7px; min-height:38px; }
+}
+@media(max-width:360px) {
+ .pokjawas-brand .dock-help { font-size:.7rem; padding:4px 6px; min-height:36px; }
+ .pokjawas-brand-text strong { font-size:.82rem; }
+}
 
 </style><style>
 /* v2.3 — pusat bantuan responsif, tanpa mengubah navigasi atau mesin PDF. */
@@ -2444,45 +2461,138 @@ document.getElementById('startup').hidden=true;
       navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(function() {});
     });
   }
+
   let deferredPrompt = null;
+
+  function isStandaloneMode() {
+    return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
+      window.navigator.standalone === true;
+  }
+
+  function showInstallGuide() {
+    const existing = document.getElementById('pokjawas-install-guide');
+    if (existing && existing.open) return;
+    if (existing) existing.remove();
+
+    const ua = navigator.userAgent || '';
+    const isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const isAndroid = /Android/i.test(ua);
+
+    const d = document.createElement('dialog');
+    d.id = 'pokjawas-install-guide';
+    d.className = 'help-v2 help-v23';
+    d.setAttribute('aria-labelledby', 'install-guide-title');
+
+    const head = document.createElement('div');
+    head.className = 'help-head';
+    const h = document.createElement('h2');
+    h.id = 'install-guide-title';
+    h.textContent = 'Install App PDF Pro Pokjawas';
+    const closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'help-close';
+    closeBtn.textContent = 'Tutup';
+    closeBtn.setAttribute('aria-label', 'Tutup panduan install app');
+    closeBtn.autofocus = true;
+    closeBtn.addEventListener('click', function() { d.close(); });
+    head.append(h, closeBtn);
+
+    const content = document.createElement('div');
+    content.className = 'help-content';
+    const intro = document.createElement('p');
+    intro.className = 'help-intro';
+    intro.textContent = 'Pasang aplikasi ini ke layar utama HP atau desktop laptop agar lebih cepat dibuka dan dapat digunakan kapan saja.';
+    content.append(intro);
+
+    const steps = [
+      ['📱', 'HP Android (Chrome / Edge)', 'Ketuk ikon titik tiga (⋮) di pojok kanan atas browser, pilih "Tambahkan ke layar utama" atau "Instal aplikasi", lalu ketuk "Instal". Jika dibuka dari WhatsApp, pilih "Buka di Chrome" terlebih dahulu.', isAndroid],
+      ['🍎', 'iPhone / iPad (Safari)', 'Buka halaman ini melalui Safari, ketuk ikon Bagikan (kotak dengan panah ke atas), pilih "Tambahkan ke Layar Utama" (Add to Home Screen), lalu ketuk "Tambah".', isIOS],
+      ['💻', 'Laptop / PC (Chrome / Edge)', 'Klik ikon pasang aplikasi (monitor dengan panah bawah) di sisi kanan kolom alamat web, atau buka menu titik tiga browser lalu pilih "Simpan dan bagikan" → "Instal halaman sebagai aplikasi".', !isAndroid && !isIOS]
+    ];
+
+    steps.forEach(function(item) {
+      const det = document.createElement('details');
+      if (item[3]) det.open = true;
+      const sum = document.createElement('summary');
+      const ic = document.createElement('span');
+      ic.className = 'help-icon';
+      ic.textContent = item[0];
+      sum.append(ic, document.createTextNode(item[1]));
+      const p = document.createElement('p');
+      p.textContent = item[2];
+      det.append(sum, p);
+      content.append(det);
+    });
+
+    d.append(head, content);
+    d.addEventListener('click', function(ev) {
+      if (ev.target === d) d.close();
+    });
+    d.addEventListener('close', function() { d.remove(); });
+    document.body.append(d);
+    if (typeof d.showModal === 'function') d.showModal();
+    else d.setAttribute('open', '');
+  }
+
   function ensureInstallButton() {
     const brand = document.querySelector('.pokjawas-brand');
     if (!brand) return;
-    let btn = brand.querySelector('.dock-install');
-    if (!deferredPrompt) {
+
+    const helpBtn = brand.querySelector('.dock-help:not(.dock-install)');
+    let actions = brand.querySelector('.pokjawas-brand-actions');
+    if (!actions) {
+      actions = document.createElement('div');
+      actions.className = 'pokjawas-brand-actions';
+      if (helpBtn) {
+        brand.insertBefore(actions, helpBtn);
+        actions.append(helpBtn);
+      } else {
+        brand.append(actions);
+      }
+    }
+
+    let btn = actions.querySelector('.dock-install');
+    if (isStandaloneMode()) {
       if (btn) btn.remove();
       return;
     }
+
     if (!btn) {
       btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'dock-help dock-install';
       btn.textContent = 'Install App';
       btn.setAttribute('aria-label', 'Pasang aplikasi ke perangkat');
-      btn.style.marginRight = '6px';
       btn.addEventListener('click', async function() {
-        if (!deferredPrompt) return;
-        const p = deferredPrompt;
-        deferredPrompt = null;
-        p.prompt();
-        try { await p.userChoice; } catch {}
-        btn.remove();
+        if (deferredPrompt) {
+          const p = deferredPrompt;
+          deferredPrompt = null;
+          p.prompt();
+          try { await p.userChoice; } catch {}
+        } else {
+          showInstallGuide();
+        }
       });
-      const helpBtn = brand.querySelector('.dock-help');
-      if (helpBtn) brand.insertBefore(btn, helpBtn);
-      else brand.append(btn);
+      if (helpBtn) actions.insertBefore(btn, helpBtn);
+      else actions.append(btn);
     }
   }
+
   window.addEventListener('beforeinstallprompt', function(e) {
     e.preventDefault();
     deferredPrompt = e;
     ensureInstallButton();
   });
+
   window.addEventListener('appinstalled', function() {
     deferredPrompt = null;
     ensureInstallButton();
-    if (typeof showNotice === 'function') showNotice('Aplikasi berhasil dipasang di perangkat Anda.');
+    if (typeof showNotice === 'function') {
+      showNotice('Aplikasi berhasil dipasang di perangkat Anda.');
+    }
   });
+
+  ensureInstallButton();
   const shell = document.getElementById('app-shell');
   if (shell && typeof MutationObserver === 'function') {
     new MutationObserver(ensureInstallButton).observe(shell, { childList: true });
